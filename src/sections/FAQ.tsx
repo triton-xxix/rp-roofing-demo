@@ -29,7 +29,7 @@ const faqs = [
   {
     question: 'Which areas do you cover?',
     answer:
-      "We're based in Forest Hill (SE23) and serve homeowners across South East London, including Sydenham, Dulwich, Crystal Palace, Penge, and surrounding areas.",
+      "We're based in Brixton (SE23) and serve homeowners across South East London, including Sydenham, Dulwich, Crystal Palace, Penge, and surrounding areas.",
   },
 ];
 
@@ -155,7 +155,7 @@ export function FAQ() {
             Still have questions? We're here to help.
           </p>
           <a
-            href="tel:02085488542"
+            href="tel:07990567457"
             className="inline-flex items-center gap-2 text-blue-700 font-semibold hover:text-amber-500 transition-colors"
           >
             Call us on 020 8548 8542

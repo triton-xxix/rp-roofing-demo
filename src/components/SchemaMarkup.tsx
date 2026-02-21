@@ -12,10 +12,10 @@ export function SchemaMarkup() {
       telephone: '+442085488542',
       address: {
         '@type': 'PostalAddress',
-        streetAddress: '3 Tynemouth Rd',
-        addressLocality: 'Forest Hill',
+        streetAddress: '3 Electric Ln',
+        addressLocality: 'Brixton',
         addressRegion: 'London',
-        postalCode: 'SE23 3QT',
+        postalCode: 'SW9 8LA',
         addressCountry: 'GB',
       },
       geo: {

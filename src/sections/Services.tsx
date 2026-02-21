@@ -114,7 +114,7 @@ export function Services() {
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
             Roofing Services in{' '}
-            <span className="text-blue-700">Forest Hill & SE London</span>
+            <span className="text-blue-700">Brixton & SE London</span>
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
             From minor repairs to complete roof replacements, we deliver quality
@@ -136,7 +136,7 @@ export function Services() {
               <div className="relative h-48 overflow-hidden">
                 <img
                   src={service.image}
-                  alt={`${service.title} in Forest Hill London`}
+                  alt={`${service.title} in Brixton London`}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
@@ -154,7 +154,7 @@ export function Services() {
                   {service.description}
                 </p>
                 <a
-                  href="tel:02085488542"
+                  href="tel:07990567457"
                   className="inline-flex items-center text-blue-700 font-semibold hover:text-amber-500 transition-colors"
                 >
                   <Phone className="w-4 h-4 mr-2" />

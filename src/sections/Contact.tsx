@@ -151,7 +151,7 @@ export function Contact() {
             {/* Contact Details */}
             <div className="animate-item flex flex-wrap gap-4 mb-8">
               <a
-                href="tel:02085488542"
+                href="tel:07990567457"
                 className="flex items-center gap-3 bg-white/10 rounded-xl p-4 hover:bg-white/20 transition-colors"
               >
                 <div className="w-12 h-12 bg-amber-500 rounded-xl flex items-center justify-center">
@@ -169,7 +169,7 @@ export function Contact() {
                 <div>
                   <p className="text-white/70 text-sm">Visit us</p>
                   <p className="text-white font-bold text-sm">
-                    3 Tynemouth Rd, Forest Hill
+                    3 Electric Ln, Brixton
                   </p>
                 </div>
               </div>
@@ -245,7 +245,7 @@ export function Contact() {
                       value={formData.postcode}
                       onChange={handleChange}
                       className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-xl text-white placeholder-white/50 focus:outline-none focus:border-amber-400 transition-colors"
-                      placeholder="e.g., SE23 3QT"
+                      placeholder="e.g., SW9 8LA"
                     />
                   </div>
                 </div>

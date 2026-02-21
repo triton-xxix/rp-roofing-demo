@@ -119,7 +119,7 @@ export function About() {
               <span className="text-amber-400">R&P Roofing</span>
             </h2>
             <p className="animate-item text-lg text-white/80 mb-8">
-              We're based in Forest Hill (SE23) and serve homeowners across
+              We're based in Brixton (SE23) and serve homeowners across
               South East London. Our work is tidy, on time, and backed by clear
               communication. With years of experience and a commitment to
               quality, we've built a reputation as the trusted local roofers.
@@ -153,7 +153,7 @@ export function About() {
                 Need help fast?
               </p>
               <a
-                href="tel:02085488542"
+                href="tel:07990567457"
                 className="inline-flex items-center text-slate-900 font-bold text-lg hover:text-slate-800 transition-colors"
               >
                 <Phone className="w-5 h-5 mr-2" />
@@ -170,7 +170,7 @@ export function About() {
         >
           <img
             src="/images/hero-roofer.jpg"
-            alt="R&P Roofing team at work in Forest Hill"
+            alt="R&P Roofing team at work in Brixton"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-blue-800/50 to-transparent lg:bg-gradient-to-l" />

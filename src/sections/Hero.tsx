@@ -113,7 +113,7 @@ export function Hero() {
       <div className="hero-bg absolute inset-0">
         <img
           src="/images/hero-roofer.jpg"
-          alt="Professional roofer repairing roof in Forest Hill London"
+          alt="Professional roofer repairing roof in Brixton London"
           className="w-full h-full object-cover"
         />
         {/* Gradient Overlay */}
@@ -138,12 +138,12 @@ export function Hero() {
               {/* Headline */}
               <h1 className="hero-headline text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-white leading-tight">
                 Trusted Local Roofers in{' '}
-                <span className="text-amber-400">Forest Hill</span>
+                <span className="text-amber-400">Brixton</span>
               </h1>
 
               {/* Subheadline */}
               <p className="hero-subheadline text-lg sm:text-xl text-white/80 max-w-xl">
-                Reliable repairs, new roofs, and flat roofing across Forest Hill
+                Reliable repairs, new roofs, and flat roofing across Brixton
                 and South East London. Fully insured with free quotes.
               </p>
 
@@ -165,7 +165,7 @@ export function Hero() {
 
               {/* CTA Buttons */}
               <div className="hero-buttons flex flex-wrap gap-4">
-                <a href="tel:02085488542" className="btn-primary">
+                <a href="tel:07990567457" className="btn-primary">
                   <Phone className="w-5 h-5 mr-2" />
                   Call 020 8548 8542
                 </a>
@@ -233,7 +233,7 @@ export function Hero() {
           <div className="flex flex-wrap items-center justify-between gap-4 bg-white/10 backdrop-blur-md rounded-2xl px-6 py-4 border border-white/20">
             <div className="flex items-center gap-6">
               <a
-                href="tel:02085488542"
+                href="tel:07990567457"
                 className="flex items-center gap-2 text-white hover:text-amber-400 transition-colors"
               >
                 <Phone className="w-5 h-5" />
@@ -241,7 +241,7 @@ export function Hero() {
               </a>
               <div className="hidden sm:flex items-center gap-2 text-white/70">
                 <MapPin className="w-5 h-5" />
-                <span>3 Tynemouth Rd, Forest Hill, London SE23 3QT</span>
+                <span>3 Electric Ln, Brixton, London SW9 8LA</span>
               </div>
             </div>
             <button

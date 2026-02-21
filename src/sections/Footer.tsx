@@ -19,7 +19,7 @@ const services = [
 ];
 
 const areas = [
-  'Forest Hill',
+  'Brixton',
   'Sydenham',
   'Dulwich',
   'Crystal Palace',
@@ -51,7 +51,7 @@ export function Footer() {
                 <span className="font-bold text-xl">Roofing</span>
               </div>
               <p className="text-slate-400 mb-4">
-                Trusted local roofers based in Forest Hill, serving South East
+                Trusted local roofers based in Brixton, serving South East
                 London with quality repairs, new roofs, and emergency services.
               </p>
               <div className="flex items-center gap-2 mb-4">
@@ -103,7 +103,7 @@ export function Footer() {
                 {services.map((service, index) => (
                   <li key={index}>
                     <a
-                      href="tel:02085488542"
+                      href="tel:07990567457"
                       className="text-slate-400 hover:text-amber-400 transition-colors"
                     >
                       {service}
@@ -119,7 +119,7 @@ export function Footer() {
               <ul className="space-y-3 mb-6">
                 <li>
                   <a
-                    href="tel:02085488542"
+                    href="tel:07990567457"
                     className="flex items-center gap-2 text-slate-400 hover:text-amber-400 transition-colors"
                   >
                     <Phone className="w-4 h-4" />
@@ -128,7 +128,7 @@ export function Footer() {
                 </li>
                 <li className="flex items-start gap-2 text-slate-400">
                   <MapPin className="w-4 h-4 mt-0.5" />
-                  <span>3 Tynemouth Rd, Forest Hill, London SE23 3QT</span>
+                  <span>3 Electric Ln, Brixton, London SW9 8LA</span>
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
                   <Mail className="w-4 h-4" />
@@ -161,7 +161,7 @@ export function Footer() {
               Fully insured roofing services.
             </p>
             <div className="flex items-center gap-4 text-sm text-slate-500">
-              <span>Forest Hill</span>
+              <span>Brixton</span>
               <span>•</span>
               <span>SE23</span>
               <span>•</span>

@@ -67,7 +67,7 @@ export function Header({ isScrolled }: HeaderProps) {
             {/* Desktop CTA */}
             <div className="hidden lg:flex items-center gap-4">
               <a
-                href="tel:02085488542"
+                href="tel:07990567457"
                 className="flex items-center gap-2 text-white font-semibold hover:text-amber-400 transition-colors"
               >
                 <Phone className="w-5 h-5" />
@@ -111,7 +111,7 @@ export function Header({ isScrolled }: HeaderProps) {
               </button>
             ))}
             <a
-              href="tel:02085488542"
+              href="tel:07990567457"
               className="flex items-center gap-3 text-amber-400 text-xl font-bold mt-4"
             >
               <Phone className="w-6 h-6" />

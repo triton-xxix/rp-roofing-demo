@@ -9,7 +9,7 @@ const testimonials = [
   {
     text: "Had a leak during heavy rain—R&P Roofing came quickly and fixed it properly. Great communication and fair price. Would definitely recommend!",
     name: 'James',
-    location: 'Forest Hill',
+    location: 'Brixton',
     rating: 5,
   },
   {

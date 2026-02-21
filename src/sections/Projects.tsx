@@ -8,7 +8,7 @@ gsap.registerPlugin(ScrollTrigger);
 const projects = [
   {
     title: 'Pitched Roof Replacement',
-    location: 'Forest Hill',
+    location: 'Brixton',
     image: '/images/new-roof.jpg',
     description: 'Complete roof replacement with premium tiles',
   },
@@ -145,7 +145,7 @@ export function Projects() {
         {/* CTA */}
         <div className="mt-12 text-center">
           <a
-            href="tel:02085488542"
+            href="tel:07990567457"
             className="inline-flex items-center gap-2 text-blue-700 font-semibold hover:text-amber-500 transition-colors"
           >
             View More Projects

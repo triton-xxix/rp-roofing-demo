@@ -6,7 +6,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 const areas = [
-  'Forest Hill',
+  'Brixton',
   'Sydenham',
   'Dulwich',
   'Crystal Palace',
@@ -111,7 +111,7 @@ export function Coverage() {
               <span className="text-amber-400">South East London</span>
             </h2>
             <p className="animate-item text-lg text-white/80 mb-8">
-              Based in Forest Hill (SE23), we're never far away. We travel
+              Based in Brixton (SE23), we're never far away. We travel
               across SE London to keep homes dry and secure. Not sure if we
               cover your area? Give us a call!
             </p>
@@ -131,12 +131,12 @@ export function Coverage() {
 
             {/* CTA */}
             <div className="animate-item flex flex-wrap gap-4">
-              <a href="tel:02085488542" className="btn-primary">
+              <a href="tel:07990567457" className="btn-primary">
                 <Phone className="w-5 h-5 mr-2" />
                 Check Your Area
               </a>
               <a
-                href="tel:02085488542"
+                href="tel:07990567457"
                 className="btn-secondary"
               >
                 Call 020 8548 8542
@@ -167,7 +167,7 @@ export function Coverage() {
                 </div>
                 <div>
                   <p className="text-white font-bold text-lg">
-                    Based in Forest Hill
+                    Based in Brixton
                   </p>
                   <p className="text-white/70">
                     Serving all of South East London
